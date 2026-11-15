@@ -6,11 +6,11 @@
 
 相关代码：
 
-- 解析：`../main/core/markdown-tree/parse.ts`
-- 序列化：`../main/core/markdown-tree/serialize.ts`
-- 布局：`../main/core/markdown-tree/layout.ts`
-- 页面：`../main/renderer/src/views/MindMapView.vue`
-- 画布：`../main/renderer/src/components/MindMapCanvas.vue`
+- 解析：`../core/markdown-tree/parse.ts`
+- 序列化：`../core/markdown-tree/serialize.ts`
+- 布局：`../core/markdown-tree/layout.ts`
+- 页面：`../renderer/src/views/MindMapView.vue`
+- 画布：`../renderer/src/components/MindMapCanvas.vue`
 - OneLook 参考实现：`../tmp/onelook/src/services/export.ts`
 
 ## 双格式解析规则
@@ -122,7 +122,7 @@ level > 0：'  '.repeat(level) + '- ' + 节点文本
 
 ## Markdown 与 LaTeX 渲染
 
-渲染逻辑在 `../main/renderer/src/services/markdown.ts`：
+渲染逻辑在 `../renderer/src/services/markdown.ts`：
 
 1. 先用正则把公式块替换为占位符，避免 marked 把 `$x_1$` 中的下划线解析成强调；
 2. 交给 marked 解析 Markdown（启用 GFM 与换行）；
