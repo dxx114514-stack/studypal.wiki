@@ -13,7 +13,7 @@
 
 ## 2. 数据存在哪里？
 
-全部保存在本机的 IndexedDB，数据库名为 `dxxs-studypal`，共 8 张表：`settings`、`providers`、`cards`、`notes`、`conversations`、`messages`、`plans`、`words`。
+全部保存在本机的 IndexedDB，数据库名为 `dxxs-studypal`，共 9 张表：`settings`、`providers`、`cards`、`notes`、`conversations`、`messages`、`plans`、`words`、`quizRecords`。
 
 - 桌面端：Electron 的用户数据目录下；
 - 移动端：系统 WebView 的应用存储中；
@@ -116,7 +116,7 @@ OneLook 的 Markdown 导入器只看**行首缩进**，不看 `#` 的数量。�
 
 ## 12. 如何彻底删除数据？
 
-1. 在应用内进入「设置」→「清空本地数据」，二次确认后会清空全部 8 张表。
+1. 在应用内进入「设置」→「清空本地数据」，二次确认后会清空全部 9 张表。
 2. 如需连应用配置一起清除，卸载应用后手动删除 Electron 的用户数据目录或移动端的应用数据。
 3. 删除此前导出的备份文件。
 4. 到模型服务商后台吊销或轮换已使用过的 API Key。
